@@ -6,7 +6,7 @@ export default function Footer() {
         <p>
           Autor: Hubert Chomicz |{' '}
           <a
-            href="https://github.com/Hubert0011/Projekt_atlas_Aplikacje_Internetowe.git"
+            href="https://github.com/Hubert0011/atlas_lesny_react"
             target="_blank"
             rel="noopener noreferrer"
           >
