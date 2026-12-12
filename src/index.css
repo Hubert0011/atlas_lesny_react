@@ -541,3 +541,33 @@ section {
     display: block;
     filter: invert(1)
 }
+
+/* Wyszukiwarka gatunków */
+.search-box {
+    max-width: 500px;
+    margin: 25px auto 15px auto;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 18px;
+    border: 2px solid var(--filter-border-color);
+    border-radius: 25px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+    transition: box-shadow 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.25);
+}
+
+.results-count {
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
