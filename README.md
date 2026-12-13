@@ -1,16 +1,50 @@
-# React + Vite
+# Atlas Polskich Lasów 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interaktywny atlas przyrodniczy prezentujący wybrane gatunki flory, grzybów oraz fauny polskich lasów. Projekt stanowi migrację oraz rozbudowę wcześniejszej statycznej wersji strony do architektury **React** wraz z automatycznym budowaniem i wdrażaniem za pomocą **GitHub Actions**.
 
-Currently, two official plugins are available:
+## Linki do projektu
+- **Repozytorium GitHub:** https://github.com/Hubert0011/atlas_lesny_react
+- **Opublikowana strona (GitHub Pages):** https://hubert0011.github.io/atlas_lesny_react/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Wykorzystane technologie
+- **React i JSX** - architektura oparta na  reużywalnych komponentach , przekazywanie danych przez `props` oraz zarządzanie stanem (`useState`, `useEffect`).
+- **Vite** - szybkie środowisko developerskie oraz bundler produkcyjny.
+- **JavaScript (ES6+)** - filtrowanie tablic, wyszukiwanie w czasie rzeczywistym, walidacja formularza, obsługa `localStorage`.
+- **HTML5 i CSS3** - semantyczna struktura, zmienne CSS, CSS Grid, Flexbox, RWD.
+- **GitHub Actions & GitHub Pages** - automatyczne budowanie (`npm run build`) i publikacja aplikacji po każdym pushowaniu zmian na gałąź `main`.
 
-## React Compiler
+## Funkcjonalności
+- **Podział na komponenty** - płynne przełączanie widoków bez przeładowywania strony.
+- **Dynamiczna Wyszukiwarka** - filtrowanie gatunków w czasie rzeczywistym po nazwie polskiej oraz łacińskiej z licznikiem wyników.
+- **Filtrowanie po kategoriach** - podział na typy lasów, drzewa, krzewy, rośliny runa, grzyby oraz duże/małe ssaki i ptaki.
+- **Powiększony Modal** - szczegółowe opisy gatunków oraz podwójne fotografie.
+- **Tryb jasny i ciemn** - przełącznik motywu z ikonami SVG i zapamiętywaniem wyboru w `localStorage`.
+- **Formularz kontaktowy z walidacją** - sprawdzanie poprawności danych oparte o Reacta.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## Uruchomienie projektu lokalnie
+1. Sklonuj repozytorium:
+```bash
+   git clone [https://github.com/Hubert0011/atlas_lesny_react.git](https://github.com/Hubert0011/atlas_lesny_react.git)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+
+2. Wejdź do folderu projektu i zainstaluj zależności:
+```
+cd atlas_lesny_react
+npm install
+```
+
+
+
+3. Uruchom lokalny serwer deweloperski:
+```
+npm run dev
+```
+
+
+
+4. Aby zbudować wersję produkcyjną:
+```
+npm run build
+```
